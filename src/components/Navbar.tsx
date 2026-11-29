@@ -17,6 +17,7 @@ function SocialIcon({name}:{name:string}){return name==="GitHub"?<svg width="17"
 export default function Navbar(){
  const menuButtonRef=useRef<HTMLButtonElement>(null);
  const [open,setOpen]=useState(false);const path=usePathname();
+ useEffect(()=>{setOpen(false)},[path]);
  useEffect(()=>{function closeOnEscape(e:KeyboardEvent){if(e.key==="Escape"&&open){setOpen(false);menuButtonRef.current?.focus()}}window.addEventListener("keydown",closeOnEscape);return ()=>window.removeEventListener("keydown",closeOnEscape)},[open]);
  return <header className="nav-shell nav-v3"><nav className="nav-inner" aria-label="Primary navigation">
   <Link className="brand" href="/#top" onClick={()=>setOpen(false)} aria-label="Adhyayan Tiwari, back to top">A<span className="brand-dot">.</span>T<span className="brand-slash">/</span></Link>

@@ -218,3 +218,6 @@ a,button{-webkit-tap-highlight-color:transparent}
 .v3-story-photo .v3-robot-path{position:static;bottom:auto;left:auto;right:auto;min-height:50px;display:flex;justify-content:center;align-items:center;gap:clamp(10px,2vw,20px);padding:12px 10px;background:#111819;color:#e9e9e3;font:clamp(11px,1.05vw,13px)/1.4 'IBM Plex Mono',monospace;letter-spacing:.07em;white-space:nowrap}
 .v3-story-photo .v3-robot-path i{color:var(--copper)}
 @media(max-width:580px){.v3-story-photo.v3-story-visual{height:auto}.v3-story-photo .v3-robot-path{min-height:44px;padding:10px 8px;gap:14px;font-size:11px}}
+
+/* Keep keyboard focus visible before a scroll reveal has completed. */
+.reveal:focus-within{opacity:1;transform:none;transition:none}

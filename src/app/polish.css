@@ -221,3 +221,8 @@ a,button{-webkit-tap-highlight-color:transparent}
 
 /* Keep keyboard focus visible before a scroll reveal has completed. */
 .reveal:focus-within{opacity:1;transform:none;transition:none}
+
+/* Print every section, including those not yet revealed by scrolling. */
+@media print{
+ .reveal{opacity:1!important;transform:none!important;transition:none!important}
+}

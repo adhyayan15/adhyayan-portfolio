@@ -63,7 +63,7 @@ a,button{-webkit-tap-highlight-color:transparent}
 .v3-project-card .project-details>p{font-size:17px;min-height:0}
 .v3-project-meta{font-size:12px}
 .v3-project-extra{max-height:0;opacity:0;overflow:hidden;transition:max-height .35s ease,opacity .24s ease}
-.v3-project-card:hover .v3-project-extra,.v3-project-card:focus-within .v3-project-extra{max-height:700px;opacity:1}
+.v3-project-card:hover .v3-project-extra,.v3-project-card:focus-within .v3-project-extra{max-height:none;opacity:1}
 .v3-project-card.v3-expanded .v3-project-extra{max-height:none;opacity:1}
 .v3-extra-line>span{font-size:12px}
 .v3-project-extra .v3-extra-line p{font-size:16px;margin:7px 0 0}

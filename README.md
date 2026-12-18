@@ -97,6 +97,8 @@ Case-study titles and descriptions come from each project's `title` and `summary
 
 Connect this GitHub repository to Vercel and deploy as a Next.js app from the repository root. New pushes to `main` trigger deployments when the Git integration is enabled. No environment variables are required.
 
+If you move the site to a custom domain or a different deployment hostname, update `metadataBase` in [src/app/layout.tsx](src/app/layout.tsx). It currently points to `https://adhyayan-portfolio-rosy.vercel.app` and supplies the origin for relative metadata URLs, including the homepage sharing image. Changing the hosting domain alone does not change this value. After deploying, inspect the rendered `og:image` URL and confirm that it loads from the intended domain.
+
 ## Assets and privacy
 
 The photographs are personal images provided by the portfolio owner; please do not reuse them without permission.
